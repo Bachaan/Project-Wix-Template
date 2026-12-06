@@ -1,0 +1,544 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #08080c;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: linear-gradient(180deg, #130f26 0%, #08080c 100%);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 900;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #ffffff;
+    color: #08080c;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-link {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #8b5cf6;
+}
+
+.hero-banner {
+    width: 100%;
+    min-height: 680px;
+    background: radial-gradient(circle at 70% 50%, #2e1065 0%, #0f0a1e 60%, #08080c 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-purple-box {
+    background-color: #7c3aed;
+    padding: 55px 50px;
+    border-radius: 20px;
+    width: 460px;
+    z-index: 2;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+.hero-purple-box .sub {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #f3e8ff;
+}
+
+.hero-purple-box h1 {
+    font-size: 50px;
+    font-weight: 900;
+    line-height: 1.05;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero-purple-box .desc {
+    font-size: 15px;
+    margin-bottom: 35px;
+    color: #ede9fe;
+}
+
+.hero-poster {
+    width: 460px;
+    height: 580px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(124, 58, 237, 0.35);
+    z-index: 2;
+}
+
+.hero-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.btn-white {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #7c3aed;
+    padding: 13px 34px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-white:hover {
+    background-color: #08080c;
+    color: #ffffff;
+}
+
+.btn-view-all {
+    background-color: #ffffff;
+    color: #08080c;
+    padding: 10px 26px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-view-all:hover {
+    background-color: #7c3aed;
+    color: #ffffff;
+}
+
+.btn-add-cart {
+    width: 85%;
+    background-color: #7c3aed;
+    color: #ffffff;
+    padding: 11px;
+    border-radius: 25px;
+    border: none;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 14px;
+    transition: 0.3s;
+}
+
+.btn-add-cart:hover {
+    background-color: #ffffff;
+    color: #7c3aed;
+}
+
+.section {
+    max-width: 1320px;
+    width: 100%;
+    margin: 70px auto;
+    padding: 0 40px;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-top h2 {
+    font-size: 32px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+.product-item {
+    text-align: center;
+    position: relative;
+}
+
+.product-img-box {
+    width: 100%;
+    height: 300px;
+    background: radial-gradient(circle, #22143d 0%, #0d0917 100%);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.product-item:hover .product-img-box img {
+    transform: scale(1.06);
+}
+
+.sale-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: #7c3aed;
+    color: #ffffff;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    z-index: 5;
+}
+
+.product-name {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.product-price {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #64748b;
+    margin-right: 6px;
+}
+
+/* SHOP BY CATEGORY (სქრინშოთი 3) */
+.category-section {
+    background-color: #16161a;
+    padding: 70px 0;
+    width: 100%;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.category-card {
+    height: 440px;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    display: block;
+    text-decoration: none;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.category-card:hover img {
+    transform: scale(1.05);
+}
+
+.category-label {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+/* SPEND & SAVE ბანერი (სქრინშოთი 5) */
+.promo-banner {
+    width: 100%;
+    height: 420px;
+    background: linear-gradient(rgba(8, 8, 12, 0.65), rgba(8, 8, 12, 0.75)), url('images/promo-bg.jpg') center/cover no-repeat;
+    background-color: #120d24;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.promo-banner h2 {
+    font-size: 46px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.promo-banner p {
+    font-size: 16px;
+    color: #e2e8f0;
+    margin-bottom: 28px;
+}
+
+.btn-purple-pill {
+    background-color: #7c3aed;
+    color: #ffffff;
+    padding: 12px 32px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-purple-pill:hover {
+    background-color: #ffffff;
+    color: #7c3aed;
+}
+
+/* NEWSLETTER სექცია (სქრინშოთი 7) */
+.newsletter-section {
+    background-color: #0e0e12;
+    padding-top: 70px;
+    text-align: center;
+    border-bottom: 35px solid #7c3aed;
+}
+
+.newsletter-section h2 {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.newsletter-section p {
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.newsletter-form {
+    max-width: 520px;
+    margin: 0 auto 50px;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.newsletter-form label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.newsletter-input {
+    width: 100%;
+    padding: 14px 18px;
+    background: transparent;
+    border: 1.5px solid #ffffff;
+    border-radius: 10px;
+    color: #ffffff;
+    margin-bottom: 16px;
+    outline: none;
+}
+
+.newsletter-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.checkbox-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.btn-submit-white {
+    background-color: #ffffff;
+    color: #08080c;
+    padding: 12px 45px;
+    border-radius: 25px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit-white:hover {
+    background-color: #7c3aed;
+    color: #ffffff;
+}
+
+.games-strip {
+    max-width: 900px;
+    margin: 0 auto -15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 0 20px;
+}
+
+.games-strip img {
+    width: 140px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.8);
+    transform: rotate(-4deg);
+}
+
+/* FOOTER (სქრინშოთი 8) */
+.footer {
+    background-color: #050507;
+    padding: 70px 60px 40px;
+    margin-top: auto;
+}
+
+.footer-top {
+    max-width: 1320px;
+    margin: 0 auto 50px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer-col h4 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.footer-col ul li a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding-top: 30px;
+    border-top: 1px solid #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* REGISTER გვერდის ფორმა */
+.register-container {
+    max-width: 450px;
+    margin: 80px auto;
+    background-color: #130f26;
+    padding: 45px;
+    border-radius: 20px;
+    border: 1px solid #2e1065;
+}
+
+.register-container h2 {
+    font-size: 28px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.register-container p {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 15px;
+    border-radius: 10px;
+    border: 1px solid #3b2d6b;
+    background-color: #08080c;
+    color: #ffffff;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #7c3aed;
+}
